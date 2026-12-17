@@ -54,7 +54,7 @@
   <rect width="1200" height="300" fill="url(#grid)" />
   
   <!-- Animated flowing curves (background decorative) -->
-  <g opacity="0.15" filter="url(#blur)">
+  <g opacity="0.15">
     <path d="M -100,100 Q 300,50 600,100 T 1200,100 T 1500,100" fill="none" stroke="url(#lineGradient)" stroke-width="3" stroke-dasharray="20,10">
       <animate attributeName="stroke-dashoffset" values="0;100;0" dur="8s" repeatCount="indefinite" />
     </path>
@@ -155,7 +155,7 @@
     
     <!-- Tagline -->
     <text x="600" y="205" text-anchor="middle" font-size="15" font-weight="500" fill="#8b949e" letter-spacing="1px" opacity="0.9">
-      🚀 Curated SaaS & Open-Source Ecosystem for Higher Authorization Rates
+      🚀 Curated SaaS &amp; Open-Source Ecosystem for Higher Authorization Rates
     </text>
     
     <!-- Version/Date badge -->
