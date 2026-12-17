@@ -80,7 +80,7 @@ The **Payment Authorization Optimization** market is estimated at **$8–12B ann
 
 ## Open-Source GitHub Projects
 
-| ⭐ Stars | 📦 Project | 💻 Language | 📝 Description |
+| ⭐ GitHub_Stars | 📦 Project | 💻 Language | 📝 Description |
 |---------|------------|-------------|----------------|
 | [![Hyperswitch Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) | **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** | Rust | Open-source composable payments platform with Revenue Recovery & Intelligent Routing modules. Routes across 120+ PSPs, BIN/region-tuned retries, cost observability. Decision Engine runs independently. |
 | [![PayOptimize Stars](https://img.shields.io/github/stars/Pawansingh3889/payoptimize?style=social&color=white)](https://github.com/Pawansingh3889/payoptimize/stargazers) | **[PayOptimize](https://github.com/Pawansingh3889/payoptimize)** | Python | Bandit-based payment orchestration with discounted Thompson sampling & decline-aware cascade. Measured +5.3pp auth uplift vs round-robin; +14pp during degradation. Honest labeling (simulated vs real rails). |
@@ -89,13 +89,13 @@ The **Payment Authorization Optimization** market is estimated at **$8–12B ann
 | [![hyperswitch-web Stars](https://img.shields.io/github/stars/juspay/hyperswitch-web?style=social&color=white)](https://github.com/juspay/hyperswitch-web/stargazers) | **[hyperswitch-web (Juspay)](https://github.com/juspay/hyperswitch-web)** | TypeScript | Web SDK & checkout UI for Hyperswitch. Pre-built payment forms, 3DS challenge flows, Apple Pay/Google Pay integration. |
 | [![hyperswitch-api Stars](https://img.shields.io/github/stars/juspay/hyperswitch-api?style=social&color=white)](https://github.com/juspay/hyperswitch-api/stargazers) | **[hyperswitch-api (Juspay)](https://github.com/juspay/hyperswitch-api)** | Rust | Core API layer for Hyperswitch payments engine. RESTful APIs for payments, refunds, mandates, webhooks. |
 
-*Sorted by GitHub stars descending. Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars descending. Stars_Badges link to each repo's stargazers page.*
 
 ---
 
 ### Additional Open-Source Projects Worth Watching
 
-| ⭐ Stars | 📦 Project | 💻 Language | 📝 Description |
+| ⭐ GitHub_Stars | 📦 Project | 💻 Language | 📝 Description |
 |---------|------------|-------------|----------------|
 | [![Payrails Stars](https://img.shields.io/github/stars/payrails/payrails?style=social&color=white)](https://github.com/payrails/payrails/stargazers) | **[Payrails](https://github.com/payrails/payrails)** | Go | Payment orchestration platform with multi-PSP routing, fallback logic, and reconciliation. |
 | [![MoneyHash Stars](https://img.shields.io/github/stars/MoneyHash/moneyhash?style=social&color=white)](https://github.com/MoneyHash/moneyhash/stargazers) | **[MoneyHash](https://github.com/MoneyHash/moneyhash)** | Python | Payment orchestration with 100+ provider integrations, smart routing, and unified vault. |
