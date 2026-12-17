@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated flowing lines -->
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Particle gradient -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Pulse animation -->
+    <animate id="pulseAnim" attributeName="opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite" />
+    
+    <!-- Flow animation for lines -->
+    <animate id="flowAnim" attributeName="stroke-dashoffset" values="0;100;0" dur="4s" repeatCount="indefinite" />
+    
+    <!-- Particle float animation -->
+    <animateTransform id="floatAnim" attributeName="transform" type="translate" values="0,0; 0,-20; 0,0" dur="6s" repeatCount="indefinite" />
+    
+    <!-- Rotate animation for decorative elements -->
+    <animateTransform id="rotateAnim" attributeName="transform" type="rotate" from="0 600 150" to="360 600 150" dur="20s" repeatCount="indefinite" />
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" />
+  
+  <!-- Animated flowing curves (background decorative) -->
+  <g opacity="0.15" filter="url(#blur)">
+    <path d="M -100,100 Q 300,50 600,100 T 1200,100 T 1500,100" fill="none" stroke="url(#lineGradient)" stroke-width="3" stroke-dasharray="20,10">
+      <animate attributeName="stroke-dashoffset" values="0;100;0" dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M -100,200 Q 300,250 600,200 T 1200,200 T 1500,200" fill="none" stroke="url(#lineGradient)" stroke-width="2" stroke-dasharray="15,15">
+      <animate attributeName="stroke-dashoffset" values="0;80;0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M -100,150 Q 400,80 800,180 T 1400,180 T 1600,180" fill="none" stroke="url(#lineGradient)" stroke-width="1.5" stroke-dasharray="10,20">
+      <animate attributeName="stroke-dashoffset" values="0;60;0" dur="10s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Floating particles -->
+  <g opacity="0.6">
+    <circle cx="100" cy="80" r="3" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 30,-40; 60,0; 30,40; 0,0" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="250" cy="50" r="2" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -20,-30; 0,0; 20,30; 0,0" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="120" r="4" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 25,25; 0,0; -25,-25; 0,0" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="550" cy="60" r="2.5" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -15,20; 0,0; 15,-20; 0,0" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="700" cy="180" r="3" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-15; 0,0; -20,15; 0,0" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="850" cy="90" r="2" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -25,10; 0,0; 25,-10; 0,0" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="200" r="3.5" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 15,25; 0,0; -15,-25; 0,0" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1100" cy="70" r="2" fill="url(#particleGradient)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -30,-20; 0,0; 30,20; 0,0" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Rotating decorative rings -->
+  <g transform="translate(600,150)" opacity="0.08">
+    <circle cx="0" cy="0" r="120" fill="none" stroke="#58a6ff" stroke-width="1" stroke-dasharray="10,10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="180" fill="none" stroke="#a371f7" stroke-width="0.5" stroke-dasharray="5,15">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="40s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="240" fill="none" stroke="#f78166" stroke-width="0.3" stroke-dasharray="8,8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="50s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Payment flow visualization (animated) -->
+  <g opacity="0.4">
+    <!-- Nodes -->
+    <circle cx="200" cy="220" r="12" fill="#58a6ff" opacity="0.8">
+      <animate attributeName="r" values="12;16;12" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="180" r="10" fill="#a371f7" opacity="0.8">
+      <animate attributeName="r" values="10;14;10" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="220" r="12" fill="#f78166" opacity="0.8">
+      <animate attributeName="r" values="12;16;12" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="800" cy="180" r="10" fill="#3fb950" opacity="0.8">
+      <animate attributeName="r" values="10;14;10" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1000" cy="220" r="12" fill="#58a6ff" opacity="0.8">
+      <animate attributeName="r" values="12;16;12" dur="2s" repeatCount="indefinite" />
+    </circle>
+    
+    <!-- Flowing paths between nodes -->
+    <path d="M 212,220 Q 306,180 388,180" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="15,10" opacity="0.5">
+      <animate attributeName="stroke-dashoffset" values="0;50;0" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 410,180 Q 505,220 588,220" fill="none" stroke="#a371f7" stroke-width="2" stroke-dasharray="15,10" opacity="0.5">
+      <animate attributeName="stroke-dashoffset" values="25;75;25" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 612,220 Q 705,180 788,180" fill="none" stroke="#f78166" stroke-width="2" stroke-dasharray="15,10" opacity="0.5">
+      <animate attributeName="stroke-dashoffset" values="0;50;0" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 810,180 Q 905,220 988,220" fill="none" stroke="#3fb950" stroke-width="2" stroke-dasharray="15,10" opacity="0.5">
+      <animate attributeName="stroke-dashoffset" values="25;75;25" dur="3s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Title and Subtitle (foreground - always visible) -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif">
+    <!-- Main Title -->
+    <text x="600" y="110" text-anchor="middle" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+      Payment Authorization Optimization
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="165" text-anchor="middle" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+      Intelligent Routing • Adaptive Retries • Network Tokens • Revenue Recovery
+    </text>
+    
+    <!-- Tagline -->
+    <text x="600" y="205" text-anchor="middle" font-size="15" font-weight="500" fill="#8b949e" letter-spacing="1px" opacity="0.9">
+      🚀 Curated SaaS & Open-Source Ecosystem for Higher Authorization Rates
+    </text>
+    
+    <!-- Version/Date badge -->
+    <g transform="translate(600, 240)">
+      <rect x="-85" y="-12" width="170" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
+      <text x="0" y="3" text-anchor="middle" font-size="12" font-weight="600" fill="#58a6ff" font-family="'SF Mono', 'Fira Code', monospace">
+        Updated: December 2026
+      </text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="200" y1="275" x2="1000" y2="275" stroke="url(#titleGradient)" stroke-width="2" opacity="0.6">
+    <animate attributeName="stroke-dashoffset" values="0;200;0" dur="5s" repeatCount="indefinite" />
+  </line>
+</svg>
